@@ -10,7 +10,8 @@
       background: #000;
       color: white;
       text-align: center;
-      height: 100vh;
+      /*height: 100vh;*/
+      /*Commented out above line to remove vh to help with scaling in an iframe*/
     }
 
     #player, #fallback {
@@ -27,13 +28,15 @@
 
     #fallback {
       display: none;
-      height: 100vh;
+      min-height: 100%;
       padding: 40px;
       display: flex;
       flex-direction: column;
       justify-content: center;
       align-items: center;
       text-align: center;
+/*added line below to help with scaling in an iframe*/
+      box-sizing: border-box;
     }
   </style>
 </head>
@@ -43,7 +46,7 @@
 
   <div id="fallback">
     <h2>We’ll be live soon!</h2>
-    <p>Our service will begin at 8:30 AM Sunday.</p>
+    <p>Our service will begin at 8:30 & 10:30 AM Sunday mornings.</p>
     <!-- <img src="fallback.jpg" alt="Fallback Image" style="max-width:100%;"> -->
   </div>
 
